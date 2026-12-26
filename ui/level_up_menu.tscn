@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://or720u51na1g"]
+
+[ext_resource type="Script" uid="uid://lo2gdsmdurva" path="res://ui/level_up_menu.gd" id="s"]
+
+[node name="LevelUpMenu" type="CanvasLayer" unique_id=616716665]
+process_mode = 3
+layer = 10
+script = ExtResource("s")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=1547134529]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.8)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1600197137]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Box" type="VBoxContainer" parent="Center" unique_id=1146056966]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Center/Box" unique_id=1116845458]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "LEVEL UP!"
+horizontal_alignment = 1
+
+[node name="Option1" type="Button" parent="Center/Box" unique_id=1101367530]
+custom_minimum_size = Vector2(400, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+
+[node name="Option2" type="Button" parent="Center/Box" unique_id=1604108345]
+custom_minimum_size = Vector2(400, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+
+[node name="Option3" type="Button" parent="Center/Box" unique_id=2045082204]
+custom_minimum_size = Vector2(400, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22

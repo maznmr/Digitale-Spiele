@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://do8r754pnn2uw"]
+
+[ext_resource type="Texture2D" uid="uid://dflhdls0dcdic" path="res://icon.svg" id="icon"]
+[ext_resource type="Script" uid="uid://bttefvi05mgef" path="res://pickups/xp_gem.gd" id="s"]
+
+[sub_resource type="CircleShape2D" id="body"]
+radius = 8.0
+
+[node name="XPGem" type="Area2D" unique_id=1698802818]
+z_index = -1
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1201353535]
+modulate = Color(0.4, 0.8, 1, 1)
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("icon")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2025407366]
+shape = SubResource("body")

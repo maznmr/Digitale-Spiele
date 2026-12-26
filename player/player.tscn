@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://d0ne52o0y3nh"]
+
+[ext_resource type="Texture2D" uid="uid://dflhdls0dcdic" path="res://icon.svg" id="icon"]
+[ext_resource type="Script" uid="uid://5r7e4jppnvxu" path="res://player/player.gd" id="s"]
+[ext_resource type="PackedScene" uid="uid://c0h5jqyf5t3ld" path="res://weapons/weapon.tscn" id="w"]
+
+[sub_resource type="CircleShape2D" id="body"]
+radius = 24.0
+
+[sub_resource type="CircleShape2D" id="hurt"]
+radius = 32.0
+
+[sub_resource type="CircleShape2D" id="pick"]
+radius = 100.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1595611025 groups=["player"]]
+collision_mask = 2
+motion_mode = 1
+script = ExtResource("s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1249345376]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("icon")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1450410293]
+shape = SubResource("body")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=717297441]
+
+[node name="Weapon" parent="." unique_id=334677353 instance=ExtResource("w")]
+
+[node name="HurtBox" type="Area2D" parent="." unique_id=1346771666]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=1491301266]
+shape = SubResource("hurt")
+
+[node name="PickupArea" type="Area2D" parent="." unique_id=634286876]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PickupArea" unique_id=1392386809]
+shape = SubResource("pick")

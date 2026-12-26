@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c0h5jqyf5t3ld"]
+
+[ext_resource type="Script" uid="uid://myi37s3x1lc7" path="res://weapons/weapon.gd" id="s"]
+
+[node name="Weapon" type="Node2D" unique_id=1516342761]
+script = ExtResource("s")
+
+[node name="ShootTimer" type="Timer" parent="." unique_id=923893726]
+wait_time = 0.6
+autostart = true

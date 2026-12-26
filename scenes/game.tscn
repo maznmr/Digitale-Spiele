@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cgqddgncbgps0"]
+
+[ext_resource type="Script" uid="uid://cqyn8vuc3mwgd" path="res://scenes/background.gd" id="b"]
+[ext_resource type="Script" uid="uid://clyxqfaqqgaeg" path="res://scenes/game.gd" id="g"]
+[ext_resource type="PackedScene" uid="uid://or720u51na1g" path="res://ui/level_up_menu.tscn" id="l"]
+[ext_resource type="PackedScene" uid="uid://d0ne52o0y3nh" path="res://player/player.tscn" id="p"]
+[ext_resource type="Script" uid="uid://cvn4wi4up2ttm" path="res://enemies/spawner.gd" id="sp"]
+
+[node name="Game" type="Node2D" unique_id=418140611]
+script = ExtResource("g")
+
+[node name="Background" type="Node2D" parent="." unique_id=219886645]
+z_index = -10
+script = ExtResource("b")
+
+[node name="Player" parent="." unique_id=764618479 instance=ExtResource("p")]
+
+[node name="Spawner" type="Node2D" parent="." unique_id=681138273]
+script = ExtResource("sp")
+
+[node name="SpawnTimer" type="Timer" parent="Spawner" unique_id=2005202982]
+autostart = true
+
+[node name="LevelUpMenu" parent="." unique_id=2011668540 instance=ExtResource("l")]
